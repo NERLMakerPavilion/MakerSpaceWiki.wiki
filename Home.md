@@ -20,11 +20,11 @@ __You must complete the [maker 101 orientation](https://github.com/NERLMakerPavi
 
 No appointment necessary to use:
 
--Laminators
+- Laminators
  
--Ellison Machine 
+- Ellison Machine 
 
--Button Makers 
+- Button Makers 
 
 simply drop in during appointment hours to use!
 
