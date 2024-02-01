@@ -19,6 +19,7 @@ __You must complete the [maker 101 orientation](https://github.com/NERLMakerPavi
 -	Media Studio
 
 No appointment necessary to use:
+
 -Laminators
  
 -Ellison Machine 
