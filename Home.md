@@ -18,6 +18,8 @@ __You must complete the [maker 101 orientation](https://github.com/NERLMakerPavi
 -	Recording Booth
 -	Media Studio
 
+
+
 No appointment necessary to use:
 
 - Laminators
@@ -27,6 +29,8 @@ No appointment necessary to use:
 - Button Makers 
 
 simply drop in during appointment hours to use!
+
+
 
 #### WEEKLY APPOINTMENT SCHEDULE
 
